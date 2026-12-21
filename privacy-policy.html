@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Radio Korça në Emigracion</title>
+<style>
+  :root { color-scheme: light dark; --bg:#ffffff; --fg:#1a1a1a; --muted:#555; --line:#ddd; --accent:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0b1426; --fg:#f2f2f2; --muted:#c4c4c4; --line:#33405a; --accent:#ff8a80; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { font-size: 1.8rem; line-height: 1.2; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid var(--line); padding: .5rem .6rem; text-align: left; vertical-align: top; }
+  .draft { border: 2px solid var(--accent); padding: .75rem 1rem; border-radius: .4rem; }
+  .meta { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy &ndash; Radio Korça në Emigracion</h1>
+<p class="meta"><strong>Effective date:</strong> 20 December 2026<br>
+<strong>Operator:</strong> KorcaLyrics (&ldquo;we&rdquo;, &ldquo;us&rdquo;)<br>
+<strong>Contact:</strong> <a href="mailto:webmaster@korcalyrics.com">webmaster@korcalyrics.com</a><br>
+<strong>Website and radio station:</strong> <a href="https://korcalyrics.com">https://korcalyrics.com</a></p>
+
+<p>This policy explains what information the <strong>Radio Korça në Emigracion</strong> Android app (&ldquo;the app&rdquo;)
+and our radio server handle when you listen. We keep it short because the app does very little.</p>
+
+<h2>1. The short version</h2>
+<ul>
+<li>You do not need an account. The app never asks for your name, email address, phone number, contacts, photos,
+microphone, camera or location.</li>
+<li>The app has <strong>no advertising and no analytics or tracking tools</strong> (no Google Analytics, Firebase or
+similar), and we do not sell your information.</li>
+<li>The app does <strong>not save</strong> your listening history or any personal data on your phone.</li>
+<li>When you listen, your phone connects to our radio server, which, like any web server, receives some technical
+information about the connection (section 3).</li>
+<li>The app shows how many people are listening and from which countries and cities, as totals only, never who they
+are (sections 2 and 3).</li>
+</ul>
+
+<h2>2. What the app does</h2>
+<p>The app plays our live internet radio stream from our own server at korcalyrics.com. When you tap
+<strong>&ldquo;Dëgjo live&rdquo;</strong> the app connects to the stream over an encrypted (HTTPS) connection and plays it.
+Playback can continue while the screen is off or while you use other apps, controlled from a notification, the lock
+screen or headset buttons. Tap <strong>&ldquo;Ndalo&rdquo;</strong> to stop.</p>
+<p>While the app is open on your screen, it also shows a <strong>&ldquo;now playing&rdquo;</strong> card with the current song
+and a scrolling line with <strong>how many people are listening, and from which countries and cities</strong> (for example
+&ldquo;Italy 3: Milan, Rome&rdquo;). This line contains only totals and place names. It never shows IP addresses, names or
+anything else that could identify a listener. See section 3 for where these place names come from.</p>
+<p>For some songs the card shows a short silent video instead of the song&rsquo;s picture. The video is downloaded from
+GitHub (section 5) and a copy is kept in the app&rsquo;s temporary storage on your phone, so that it is not downloaded
+every time. You can delete these copies by clearing the app&rsquo;s cache in the phone&rsquo;s settings.</p>
+
+<h2>3. Information our radio server receives when you listen</h2>
+<p>Like every internet radio stream, our server necessarily receives:</p>
+<ul>
+<li>your <strong>IP address</strong>;</li>
+<li>the <strong>time</strong> you connected, how long you listened and how much data was sent;</li>
+<li>the <strong>stream address</strong> you requested; and</li>
+<li>a <strong>user-agent</strong> text that your phone&rsquo;s operating system adds to web requests. On Android this normally
+includes the Android version and the phone model. The app does not add an advertising ID, device ID or any account
+identifier.</li>
+</ul>
+<p>From the IP address, our radio software works out an <strong>approximate location</strong> (country and city, never
+your exact position) for listener statistics. It does this with a location database stored on our own server; your IP
+address is not sent to another company for this.</p>
+<p><strong>Listener locations shown in the app:</strong> the scrolling line in the app (section 2) is built from these
+approximate locations, but only as <strong>counts per country and city</strong>. The app gets it about every 30 seconds
+from a small program of ours that runs on Cloudflare (section 5). That program reads the current listener list from our
+server and passes on only the total, the countries, the numbers and the city names. IP addresses and user-agents never
+leave our server this way and are never sent to the app. A city is shown only as the location database names it, so in a
+small city with one listener, other listeners can see that someone in that city is listening, but not who.</p>
+<p><strong>What we use it for:</strong> to deliver the stream; to keep the service working and secure (for example, to
+spot abuse); and to produce <strong>listener statistics</strong> (how many people listen, when, and from which countries) so
+we can run the station. We do not use it to identify you, to profile you, or for advertising.</p>
+<p><strong>How long we keep it:</strong> listener records in our radio software (IP address, user-agent, approximate
+location and connection times) are kept for up to <strong>60 days</strong> and then deleted automatically. The streaming
+server also keeps a small technical access log, which includes IP addresses, for troubleshooting; it has a fixed maximum
+size, and older entries are overwritten automatically as new ones are added. We may keep statistics that no longer
+identify anyone (such as total listener counts per hour or per country) for longer.</p>
+<p><strong>Who can see it:</strong> only us and our server hosting provider, Hetzner Online GmbH (Germany), which runs the
+server on our behalf. We do not share it with anyone else, except if the law requires it. (The listener counts per
+country and city described above are not personal data in this sense and are shown to everyone who uses the app.)</p>
+
+<h2>4. Permissions the app asks for</h2>
+<table>
+<thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><td>Internet</td><td>To connect to the radio stream.</td></tr>
+<tr><td>Notifications (Android 13 and newer)</td><td>To show the playback controls (&ldquo;Ndalo&rdquo;) while the radio plays, and to tell you if the stream stops because of a connection problem. You can refuse; the radio still plays, but the controls and the notice may not appear.</td></tr>
+<tr><td>Foreground service (media playback)</td><td>So the radio keeps playing when the screen is off or you switch apps.</td></tr>
+<tr><td>Wake lock</td><td>To keep the network connection active while the radio plays with the screen off.</td></tr>
+</tbody>
+</table>
+<p>The notifications are created on your phone. We do not use a push-notification service and we do not receive any
+information from them.</p>
+
+<h2>5. Other parties</h2>
+<ul>
+<li><strong>Google Play and Android.</strong> If you install the app from Google Play, Google collects information about the
+installation under Google&rsquo;s own privacy policy. We do not receive your Google account details.</li>
+<li><strong>Our hosting provider</strong> stores the server data described in section 3 for us.</li>
+<li><strong>Cloudflare, Inc.</strong> runs, on our behalf, the small program that provides the listener counts per country
+and city (section 3). When the app asks for these counts, Cloudflare receives the connection, including your IP address,
+as any web service does, and handles it under its own privacy policy. The app sends it no other information about you.</li>
+<li><strong>GitHub, Inc.</strong> hosts the short song videos (section 2). When the app downloads a video, GitHub
+receives the connection, including your IP address, the Android version and the phone model, as any web service does, and
+handles it under its own privacy policy. The app sends it no other information about you.</li>
+<li>The stream is served by us, not by a third-party streaming or advertising network.</li>
+</ul>
+
+<h2>6. Children</h2>
+<p>The app is a general radio app and is not designed for children. We do not knowingly collect personal information from
+children. The only data involved is the technical connection data in section 3.</p>
+
+<h2>7. Your rights</h2>
+<p>Because there are no accounts, we can only find data about you if you tell us your IP address and roughly when you
+listened. Depending on where you live (for example in the European Union, the United Kingdom, or some US states) you may
+have the right to ask us for a copy of the personal data we hold about you, to have it corrected or deleted, to object to
+our use of it, and to complain to your local data-protection authority. To make a request, write to
+<a href="mailto:webmaster@korcalyrics.com">webmaster@korcalyrics.com</a>. We will reply within one month.</p>
+<p>Where the EU or UK General Data Protection Regulation applies, our legal basis for handling this technical data is our
+legitimate interest in delivering, securing and measuring our radio service (GDPR Article 6(1)(f)).</p>
+
+<h2>8. Security</h2>
+<p>The stream and the app&rsquo;s connection to it use HTTPS. Access to our server is limited to us and our hosting provider. No
+system is perfectly secure, and we cannot guarantee absolute security.</p>
+
+<h2>9. Where data is stored</h2>
+<p>Our server is located in <strong>Finland</strong>, in the European Union. If you listen from another country, your
+connection data is sent to that server.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If we change this policy we will update the date above and, for important changes, tell you in the app description or on
+korcalyrics.com. The current version is always the one at the address where you are reading this page.</p>
+
+<h2>11. Contact</h2>
+<p>KorcaLyrics<br><a href="mailto:webmaster@korcalyrics.com">webmaster@korcalyrics.com</a></p>
+</main>
+</body>
+</html>
